@@ -7927,7 +7927,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/helm-controller:v1.7.2
+        image: ghcr.io/fluxcd/helm-controller:v1.7.3
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -8024,7 +8024,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/kustomize-controller:v1.10.2
+        image: ghcr.io/fluxcd/kustomize-controller:v1.10.3
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -8118,7 +8118,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/notification-controller:v1.10.1
+        image: ghcr.io/fluxcd/notification-controller:v1.10.2
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -8228,7 +8228,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/source-controller:v1.10.2
+        image: ghcr.io/fluxcd/source-controller:v1.10.3
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -8333,7 +8333,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/source-watcher:v2.3.1
+        image: ghcr.io/fluxcd/source-watcher:v2.3.2
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
