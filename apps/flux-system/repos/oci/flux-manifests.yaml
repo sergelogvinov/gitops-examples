@@ -8,4 +8,4 @@ spec:
   interval: 168h
   url: oci://ghcr.io/fluxcd/flux-manifests
   ref:
-    digest: sha256:d5f5922b15812578d6411ef37f889154255b3db98094b3503942f24a44b25536
+    digest: sha256:5a60ac918dc30beba6b03afa87c7c009c8e72a475420c3942acd53890a7a81a5
