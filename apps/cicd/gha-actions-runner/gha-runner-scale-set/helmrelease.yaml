@@ -45,7 +45,7 @@ spec:
 
     image:
       repository: ghcr.io/sergelogvinov/github-actions-runner
-      tag: "2.338.2"
+      tag: "2.339.1"
 
     controllerServiceAccount:
       name: arc
